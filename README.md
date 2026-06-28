@@ -66,6 +66,8 @@ A voice- and vision-driven mobile robot built on a **LangGraph "brain"** and a *
                                                └──────────────┘
 ```
 
+> 📐 Full hand-drawn system design: **[docs/architecture-diagram.png](docs/architecture-diagram.png)** (rendered in [ARCHITECTURE.md](ARCHITECTURE.md)).
+
 | Board | Folder | Role |
 |---|---|---|
 | **Jetson Orin Nano 8GB** | [`jetson/`](jetson/) | Pure perception + voice: camera, wake-word, STT (Whisper), TTS (Kokoro), YOLOv8n object directions, and the future Isaac ROS SLAM / Nav2 / nvblox stack. |
@@ -94,6 +96,7 @@ langrobo/
 ├── ARCHITECTURE.md           ← system-level design (both boards + ESP32)
 ├── docs/
 │   ├── robot.png                  ← design rendering
+│   ├── architecture-diagram.png   ← hand-drawn system design
 │   ├── LangRobo-Overview.pdf      ← product overview deck
 │   └── LangRobo_Presentation.pptx
 ├── jetson/                   ← Jetson perception + voice stack (was: speech_vision)
@@ -113,7 +116,7 @@ Each subfolder keeps its own detailed `README.md`, `ARCHITECTURE.md`, and `SETUP
 
 | You want to… | Go to |
 |---|---|
-| Understand the whole system | [ARCHITECTURE.md](ARCHITECTURE.md) |
+| Understand the whole system | [ARCHITECTURE.md](ARCHITECTURE.md) · [system diagram](docs/architecture-diagram.png) |
 | Build / run the **Jetson** side | [jetson/README.md](jetson/README.md), [jetson/SETUP.md](jetson/SETUP.md) |
 | Build / run the **Pi 5 brain** | [pi5/README.md](pi5/README.md), [pi5/SETUP.md](pi5/SETUP.md) |
 | Wire the two boards together | [pi5/INTEGRATION.md](pi5/INTEGRATION.md), [jetson/PI5_SETUP.md](jetson/PI5_SETUP.md) |

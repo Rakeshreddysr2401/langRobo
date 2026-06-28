@@ -2,6 +2,12 @@
 
 This is the **system-level** view: how the three boards and the off-board LLM server cooperate to turn speech into perception, reasoning, and motion. For board-internal detail, see [`jetson/ARCHITECTURE.md`](jetson/ARCHITECTURE.md) (perception/voice) and [`pi5/ARCHITECTURE.md`](pi5/ARCHITECTURE.md) (LangGraph brain).
 
+## System Diagram
+
+[![LangRobo system design — Jetson (Isaac ROS perception/voice) ↔ Pi5 (LangGraph + micro-ROS) ↔ ESP32 rover, with the Mac Mini llama.cpp server and the future RealSense D555](docs/architecture-diagram.png)](docs/architecture-diagram.png)
+
+> Hand-drawn design overview. **Left:** Jetson Orin Nano (Docker / Isaac ROS — STT, TTS, vision, future SLAM/Nav2). **Top:** Mac Mini running `llama.cpp` (Gemma/Qwen multimodal, OpenAI-compatible HTTP) — LangGraph's reasoning engine, no external API needed. **Center:** Raspberry Pi 5 running the LangGraph multi-agent graph + the ROS 2 bridge + micro-ROS agent. **Right:** the ESP32 rover (4 motors over micro-ROS) and the future RealSense D555 depth camera. (Click to view full size.)
+
 ---
 
 ## Design Principle
