@@ -4,6 +4,8 @@ A voice- and vision-driven mobile robot built on a **LangGraph "brain"** and a *
 
 > This repository unifies the two halves of the project — the **Jetson** perception/voice stack and the **Pi 5** reasoning/control stack — into a single showcase repo, with a top-level architecture overview and the project presentation.
 
+**▶️ Watch the POC videos: [YouTube — @LangRobo](https://www.youtube.com/@LangRobo)**
+
 ---
 
 ## The System at a Glance
@@ -80,6 +82,7 @@ Each subfolder keeps its own detailed `README.md`, `ARCHITECTURE.md`, and `SETUP
 | Build / run the **Pi 5 brain** | [pi5/README.md](pi5/README.md), [pi5/SETUP.md](pi5/SETUP.md) |
 | Wire the two boards together | [pi5/INTEGRATION.md](pi5/INTEGRATION.md), [jetson/PI5_SETUP.md](jetson/PI5_SETUP.md) |
 | See the presentation | [docs/LangRobo_Presentation.pptx](docs/LangRobo_Presentation.pptx) |
+| **Watch POC videos** | ▶️ [YouTube — @LangRobo](https://www.youtube.com/@LangRobo) |
 
 ### Secrets
 The Pi 5 brain needs API keys (OpenAI / LangSmith / Tavily). Copy the template and fill it in — **never commit the real file**:
