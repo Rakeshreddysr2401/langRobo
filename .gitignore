@@ -1,0 +1,36 @@
+# ── LangRobo monorepo root ignore ──
+# Per-subfolder .gitignore files (jetson/.gitignore, pi5/.gitignore) still apply.
+
+# Secrets — never commit (use example.env as the template)
+.env
+*.env
+!example.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# ROS 2 build artifacts
+build/
+install/
+log/
+
+# LangGraph Studio
+.langgraph_api/
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Binary packages
+*.deb
